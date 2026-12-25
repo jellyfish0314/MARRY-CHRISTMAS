@@ -183,7 +183,7 @@ void main() {
     vec3 ice = mix(vec3(.42, .78, 1.0), vec3(.86, .96, 1.0), aFlair.w);
     vec3 hue = mix(ice, vec3(1., .76, .34), smoothstep(.78, .94, grain));
     float size = isFlake ? (8.5 + depth * 12.5) : (1.8 + depth * 3.0 + pow(spark, 16.) * 5.6);
-    float light = gate * flick * (isFlake ? (.56 + .58 * depth) : (.34 + .52 * depth * depth + .48 * pow(spark, 14.))) * uDust;
+    float light = gate * flick * (isFlake ? (.56 + .58 * depth) : (.34 + .52 * depth * depth + .48 * pow(spark, 14.))) * uDust * 0.55;
     gl_Position = vec4(xx * 2. - 1., 1. - 2. * yy, 0., 1.);
     gl_PointSize = clamp(size * clamp(uBox.z / 550., .78, 1.52) * uPixel, 1., 38.);
     vHue = hue;
