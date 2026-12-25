@@ -8,8 +8,9 @@ const rootDir = import.meta.dirname;
 
 export default defineConfig(() => {
   return {
-    // Deployed under the GitHub Pages sub-path: https://jellyfish0314.github.io/MARRY-CHRISTMAS/
-    base: '/MARRY-CHRISTMAS/',
+    // Relative base so the built assets work whether served from a branch root
+    // or the GitHub Actions sub-path: https://jellyfish0314.github.io/MARRY-CHRISTMAS/
+    base: './',
     plugins: [
       react(),
       tailwindcss(),
