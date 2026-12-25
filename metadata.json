@@ -1,0 +1,6 @@
+{
+  "name": "Frost Helix · 项佳燕的冰晶圣诞树",
+  "description": "可交互的冰晶雪花圣诞树体验，支持手机、平板与电脑端自由旋转、装饰挂件、流星染灯、绽放烟花与星河展开。献给项佳燕：圣诞快乐!要一直开开心心的哦。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

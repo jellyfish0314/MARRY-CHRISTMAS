@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    height: 100dvh;
+    margin: 0;
+    padding: 0;
+    background-color: #000000;
+    color: #eef4fa;
+    overflow: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-family: "ZCOOL XiaoWei", "Songti SC", "PingFang SC", serif;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Gorgeous ornate italic typography for all English copy */
+.font-en-script {
+  font-family: "Pinyon Script", "Cormorant Garamond", "Snell Roundhand", "Brush Script MT", cursive;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0.025em;
+}
+
+.font-en-italic {
+  font-family: "Cormorant Garamond", "Didot", "Bodoni MT", Georgia, serif;
+  font-style: italic;
+  letter-spacing: 0.08em;
+}
+
+/* Dreamy poetic handwritten Chinese calligraphy for the wish */
+.font-zh-wish {
+  font-family: "Ma Shan Zheng", "ZCOOL XiaoWei", "Kaiti SC", "STKaiti", serif;
+  letter-spacing: 0.14em;
+}
+
+.font-zh-editorial {
+  font-family: "ZCOOL XiaoWei", "Songti SC", "STSong", serif;
+}
+
+/* Ethereal frost & champagne luminescence with crisp dark contrast halo */
+.wish-glow {
+  color: #fff6e6;
+  text-shadow:
+    0 2px 12px rgba(0, 0, 0, 0.98),
+    0 0 22px rgba(0, 0, 0, 0.92),
+    0 0 18px rgba(255, 212, 134, 0.52),
+    0 0 34px rgba(132, 206, 250, 0.34);
+}
+
+.wish-sub-glow {
+  text-shadow:
+    0 2px 10px rgba(0, 0, 0, 0.98),
+    0 0 18px rgba(0, 0, 0, 0.88);
+}
+
+.title-ice-glow {
+  text-shadow:
+    0 0 28px rgba(178, 228, 255, 0.52),
+    0 0 60px rgba(255, 218, 152, 0.28),
+    0 2px 14px rgba(0, 0, 0, 0.95);
+}
+
+.welcome-title-glow {
+  background: linear-gradient(180deg, #ffffff 0%, #d8f1ff 52%, #ffe3ad 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 26px rgba(164, 222, 255, 0.52))
+    drop-shadow(0 0 64px rgba(255, 212, 138, 0.28));
+}
+
+@keyframes etherealFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-ethereal-float {
+  animation: etherealFloat 5.5s ease-in-out infinite;
+}
+
+@keyframes softPulseGlow {
+  0%, 100% {
+    opacity: 0.72;
+    box-shadow: 0 0 22px rgba(160, 220, 255, 0.22), 0 0 46px rgba(255, 212, 138, 0.14);
+  }
+  50% {
+    opacity: 1;
+    box-shadow: 0 0 34px rgba(160, 220, 255, 0.42), 0 0 68px rgba(255, 212, 138, 0.28);
+  }
+}
+
+.animate-soft-pulse {
+  animation: softPulseGlow 3.2s ease-in-out infinite;
+}
+
+@keyframes wishAppearFade {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.97);
+    filter: blur(8px);
+  }
+  16% {
+    opacity: 1;
+    transform: translateY(0px) scale(1);
+    filter: blur(0px);
+  }
+  80% {
+    opacity: 1;
+    transform: translateY(-4px) scale(1);
+    filter: blur(0px);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-16px) scale(1.02);
+    filter: blur(6px);
+  }
+}
+
+.animate-wish-fleeting {
+  animation: wishAppearFade 6.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ethereal-float,
+  .animate-soft-pulse {
+    animation: none;
+  }
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
